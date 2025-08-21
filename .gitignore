@@ -366,3 +366,9 @@ TestOutput/
 
 # Test JSON files
 test-config.json
+
+# Arquivos de configuração com dados sensíveis
+appsettings.json
+
+# Diretórios de teste
+Testes/
