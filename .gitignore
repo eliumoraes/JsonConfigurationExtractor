@@ -372,3 +372,7 @@ appsettings.json
 
 # Diretórios de teste
 Testes/
+
+# Diretórios de configurações extraídas do banco
+RiskAnalysisConfiguration/
+RiskAnalysisConfiguration_*/
